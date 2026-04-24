@@ -1,0 +1,41 @@
+.navbar {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 0 2rem;
+  margin-bottom: 4rem;
+  background-color: var(--accent-color);
+  
+  
+
+  img {
+    width: 3rem;
+    height: 3rem;
+  }
+
+  ul {
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+    list-style: none;
+    padding: 0;
+    margin: 0 auto;
+  }
+
+  
+
+  a {
+    text-decoration: none;
+    color: var(--Text-color);
+    text-transform: uppercase;
+    font-weight: bold;
+  }
+
+  :hover {
+    color: var(--button-color);
+  }
+
+  .active {
+    color: var(--button-color);
+  }
+}
