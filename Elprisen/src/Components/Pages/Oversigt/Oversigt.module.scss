@@ -22,9 +22,10 @@
 
 .topRow {
   display: flex;
-  justify-content: flex-end;
-  width: 100%;
-  margin-bottom: 16px;
+    justify-content: flex-end;
+    width: 100%;
+    margin-bottom: 16px;
+    margin-top: -16px;
 }
 
 .header {

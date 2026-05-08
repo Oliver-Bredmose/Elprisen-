@@ -1,12 +1,35 @@
-input[type="date"]::-webkit-calendar-picker-indicator {
-    background-image: url(./../../images/Calendar_.png);
-    width: 15px;
-    padding: 0px;
-    margin: 0px;
-    margin-top: 10px;
+.input [type="date"] {
+    background-color: #1e1e1e;
+    color: white;
+    border: none;
+    border-radius: 12px;      
+    padding: 12px 20px;       
+    font-size: 1rem;          
+    width: 80%;               
+    outline: none;
+    appearance: none;
+    -webkit-appearance: none;
+    box-sizing: border-box;
 }
 
-.custom-inpt { // style class to adjust the Date Input control default padding value
+input[type="date"]::-webkit-calendar-picker-indicator {
+    background-image: url(./../../images/Calendar_.png);
+    width: 28px;
+    height: 28px;
+    padding: 0px;
+    margin: 0px;
+    filter: brightness(0) saturate(100%) invert(72%) sepia(60%) saturate(500%) hue-rotate(60deg) brightness(95%) contrast(100%);
+    cursor: pointer;
+}
+
+.input {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-bottom: 24px;
+}
+
+.custom-inpt { 
     padding: 10px !important;
 }
 
@@ -36,17 +59,17 @@ input[type="date"]::-webkit-calendar-picker-indicator {
   border: none;
   border-radius: 12px;
   padding: 10px;
-  cursor: pointer;
+  cursor: pointer
 }
 
 .gearIcon img{
   filter: brightness(0) saturate(100%) invert(88%) sepia(78%) saturate(874%) hue-rotate(40deg) brightness(91%) contrast(103%);
-
 }
 
 .topRow {
-  display: flex;
-  justify-content: flex-end;
-  width: 100%;
-  margin-bottom: 16px;
+    display: flex;
+    justify-content: flex-end;
+    width: 100%;
+    margin-bottom: 16px;
+    margin-top: -16px;
 }
