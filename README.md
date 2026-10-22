@@ -1,6 +1,6 @@
 # Elpris-app
 
-En app, der viser de aktuelle danske elpriser time for time. Lavet som hovedforløbsopgave på webudvikleruddannelsen på Techcollege Aalborg. Bedømt til 10.
+En app, der viser de aktuelle danske elpriser time for time. Lavet som hovedforløbsopgave på webudvikleruddannelsen på Techcollege Aalborg.
 
 ## Hvad kan appen
 
